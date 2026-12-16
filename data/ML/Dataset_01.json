@@ -1,0 +1,26 @@
+[
+    {
+        "surface": 20,
+        "prix": 150000
+    },
+    {
+        "surface": 40,
+        "prix": 250000
+    },
+    {
+        "surface": 60,
+        "prix": 350000
+    },
+    {
+        "surface": 80,
+        "prix": 450000
+    },
+    {
+        "surface": 100,
+        "prix": 550000
+    },
+    {
+        "surface": 120,
+        "prix": 650000
+    }
+]
